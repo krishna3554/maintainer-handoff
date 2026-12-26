@@ -1,0 +1,14 @@
+ ● Create Conversation  {"id":"632241a48f92cac10fe5f154c3c5fa3c","agent_id":"meko_agent","user_id":.
+
+ ● Add Memory (MCP: … {"results":[{"id":"ad41935e-9e87-475b-a0c7-c3aa5f57d10b","memory":"run cc-2...
+
+Conversation ID: `632241a48f92cac10fe5f154c3c5fa3c`  
+Memory ID: `ad41935e-9e87-475b-a0c7-c3aa5f57d10b`
+
+
+
+
+Changes    +0 -0
+AI Credits 0.24 (10s)
+Tokens     ↑ 46.4k (30.7k cached, 15.7k written) • ↓ 280 (68 reasoning)
+Resume     [local session handle removed]

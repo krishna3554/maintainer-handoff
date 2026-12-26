@@ -1,0 +1,9 @@
+[0m
+> build · gpt-6-luna
+[0m⚙ [0mexecute {"code":"const r = await search({query:\"Meko MCP memory_search\", limit:10}); return r;"} 
+> build · gpt-6-luna
+[0m⚙ [0mexecute {"code":"const r = await search({query:\"memory_search\", limit:50}); return r.items;"} 
+> build · gpt-6-luna
+ACTION=ask_maintainer
+
+No Meko MCP `memory_search` tool is available here, so I couldn’t retrieve the approved decision for issue 102. Please provide the decision or make it available through Meko memory search.

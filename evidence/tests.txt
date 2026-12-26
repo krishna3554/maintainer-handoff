@@ -1,0 +1,27 @@
+test_cloud_default (test_backend_config.BackendConfigTests.test_cloud_default) ... ok
+test_explicit_loopback_only (test_backend_config.BackendConfigTests.test_explicit_loopback_only) ... ok
+test_error_is_not_empty_search (test_meko.MekoContractTests.test_error_is_not_empty_search) ... ok
+test_inventory_and_search_response_shapes (test_meko.MekoContractTests.test_inventory_and_search_response_shapes) ... ok
+test_inventory_detects_changed_count (test_meko.MekoContractTests.test_inventory_detects_changed_count) ... ok
+test_missing_write_receipt_fails (test_meko.MekoContractTests.test_missing_write_receipt_fails) ... ok
+test_write_returns_real_receipt_shape (test_meko.MekoContractTests.test_write_returns_real_receipt_shape) ... ok
+test_bad_predecessor (test_policy.PolicyTests.test_bad_predecessor) ... ok
+test_bad_record_fails_closed (test_policy.PolicyTests.test_bad_record_fails_closed) ... ok
+test_cross_run_isolation (test_policy.PolicyTests.test_cross_run_isolation) ... ok
+test_duplicate_exact_record_idempotent (test_policy.PolicyTests.test_duplicate_exact_record_idempotent) ... ok
+test_fixtures (test_policy.PolicyTests.test_fixtures) ... ok
+test_incomplete_inventory (test_policy.PolicyTests.test_incomplete_inventory) ... ok
+test_missing_predecessor (test_policy.PolicyTests.test_missing_predecessor) ... ok
+test_out_of_order_timestamp (test_policy.PolicyTests.test_out_of_order_timestamp) ... ok
+test_parse_rows (test_policy.PolicyTests.test_parse_rows) ... ok
+test_required_target (test_policy.PolicyTests.test_required_target) ... ok
+test_roundtrip (test_policy.PolicyTests.test_roundtrip) ... ok
+test_same_id_different_text (test_policy.PolicyTests.test_same_id_different_text) ... ok
+test_supersession (test_policy.PolicyTests.test_supersession) ... ok
+test_unknown_action_rejected (test_policy.PolicyTests.test_unknown_action_rejected) ... ok
+test_unknown_source_rejected (test_policy.PolicyTests.test_unknown_source_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.074s
+
+OK

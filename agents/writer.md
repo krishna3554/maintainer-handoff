@@ -1,0 +1,3 @@
+# Agent A: Codex (fresh session, synthetic data only)
+
+Use a newly created private Meko datapack for this experiment. Confirm the run ID, the data pack and `python -m handoff.cli check` before writing. Read `fixtures/approved.json`; it represents fictional, human-approved decisions, not real maintainers. Run `python -m handoff.cli seed --run RUN --writer codex-writer` exactly once. Preserve the JSON receipts as evidence. Do not guess IDs if writes fail. Do not call GitHub, share the datapack or publish anything. Finish your session; pass only the run ID and datapack ID (never the key or answers) to Agent B.

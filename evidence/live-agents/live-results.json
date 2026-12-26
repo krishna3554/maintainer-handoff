@@ -1,0 +1,42 @@
+{
+  "mode": "live-meko-oss",
+  "writer": "meko-cli",
+  "reader": "MCP Python SDK",
+  "cases": [
+    {
+      "issue": "demo/repo#101",
+      "action": "refer_existing",
+      "expected": "refer_existing",
+      "decision": "duplicate-v1",
+      "ms": 33
+    },
+    {
+      "issue": "demo/repo#102",
+      "action": "prepare_patch",
+      "expected": "prepare_patch",
+      "decision": "new-v1",
+      "ms": 33
+    },
+    {
+      "issue": "demo/repo#103",
+      "action": "prepare_patch",
+      "expected": "prepare_patch",
+      "decision": "changed-v2",
+      "ms": 38
+    },
+    {
+      "issue": "demo/repo#104",
+      "action": "ask_maintainer",
+      "expected": "ask_maintainer",
+      "decision": null,
+      "ms": 41
+    },
+    {
+      "issue": "demo/repo#105",
+      "action": "ask_maintainer",
+      "expected": "ask_maintainer",
+      "decision": null,
+      "ms": 41
+    }
+  ]
+}

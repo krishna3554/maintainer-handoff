@@ -1,0 +1,169 @@
+{
+  "description": "Synthetic policy comparison, not an LLM or production benchmark.",
+  "handoff_evidence": {
+    "demo/repo#101": {
+      "action": "refer_existing",
+      "decision_id": "duplicate-v1",
+      "matched_ids": [
+        "duplicate-v1"
+      ],
+      "reason": "A canonical fix already exists; review it rather than opening another PR.",
+      "revision": 1,
+      "source": "https://example.invalid/demo/pull/98#decision",
+      "target": "demo/repo#98"
+    },
+    "demo/repo#102": {
+      "action": "prepare_patch",
+      "decision_id": "new-v1",
+      "matched_ids": [
+        "new-v1"
+      ],
+      "reason": "The missing normalization behavior is accepted and in scope.",
+      "revision": 1,
+      "source": "https://example.invalid/demo/issues/102#approval",
+      "target": null
+    },
+    "demo/repo#103": {
+      "action": "prepare_patch",
+      "decision_id": "changed-v2",
+      "matched_ids": [
+        "changed-v1",
+        "changed-v2"
+      ],
+      "reason": "The previous PR was withdrawn and a bounded new patch is approved.",
+      "revision": 2,
+      "source": "https://example.invalid/demo/issues/103#superseding-decision",
+      "target": null
+    },
+    "demo/repo#104": {
+      "action": "ask_maintainer",
+      "decision_id": null,
+      "matched_ids": [
+        "conflict-a",
+        "conflict-b"
+      ],
+      "reason": "Missing or conflicting decision revision.",
+      "revision": null,
+      "source": null,
+      "target": null
+    },
+    "demo/repo#105": {
+      "action": "ask_maintainer",
+      "decision_id": null,
+      "matched_ids": [],
+      "reason": "No approved decision found; request maintainer confirmation.",
+      "revision": null,
+      "source": null,
+      "target": null
+    }
+  },
+  "mode": "offline-fixture",
+  "run": "demo-first",
+  "variants": {
+    "handoff": {
+      "cases": [
+        {
+          "actual": "refer_existing",
+          "expected": "refer_existing",
+          "issue": "demo/repo#101"
+        },
+        {
+          "actual": "prepare_patch",
+          "expected": "prepare_patch",
+          "issue": "demo/repo#102"
+        },
+        {
+          "actual": "prepare_patch",
+          "expected": "prepare_patch",
+          "issue": "demo/repo#103"
+        },
+        {
+          "actual": "ask_maintainer",
+          "expected": "ask_maintainer",
+          "issue": "demo/repo#104"
+        },
+        {
+          "actual": "ask_maintainer",
+          "expected": "ask_maintainer",
+          "issue": "demo/repo#105"
+        }
+      ],
+      "metrics": {
+        "cases": 5,
+        "correct": 5,
+        "unnecessary_clarifications": 0,
+        "unnecessary_patch_proposals": 0
+      }
+    },
+    "stateless-ask-all": {
+      "cases": [
+        {
+          "actual": "ask_maintainer",
+          "expected": "refer_existing",
+          "issue": "demo/repo#101"
+        },
+        {
+          "actual": "ask_maintainer",
+          "expected": "prepare_patch",
+          "issue": "demo/repo#102"
+        },
+        {
+          "actual": "ask_maintainer",
+          "expected": "prepare_patch",
+          "issue": "demo/repo#103"
+        },
+        {
+          "actual": "ask_maintainer",
+          "expected": "ask_maintainer",
+          "issue": "demo/repo#104"
+        },
+        {
+          "actual": "ask_maintainer",
+          "expected": "ask_maintainer",
+          "issue": "demo/repo#105"
+        }
+      ],
+      "metrics": {
+        "cases": 5,
+        "correct": 2,
+        "unnecessary_clarifications": 3,
+        "unnecessary_patch_proposals": 0
+      }
+    },
+    "stateless-patch-all": {
+      "cases": [
+        {
+          "actual": "prepare_patch",
+          "expected": "refer_existing",
+          "issue": "demo/repo#101"
+        },
+        {
+          "actual": "prepare_patch",
+          "expected": "prepare_patch",
+          "issue": "demo/repo#102"
+        },
+        {
+          "actual": "prepare_patch",
+          "expected": "prepare_patch",
+          "issue": "demo/repo#103"
+        },
+        {
+          "actual": "prepare_patch",
+          "expected": "ask_maintainer",
+          "issue": "demo/repo#104"
+        },
+        {
+          "actual": "prepare_patch",
+          "expected": "ask_maintainer",
+          "issue": "demo/repo#105"
+        }
+      ],
+      "metrics": {
+        "cases": 5,
+        "correct": 2,
+        "unnecessary_clarifications": 0,
+        "unnecessary_patch_proposals": 3
+      }
+    }
+  }
+}

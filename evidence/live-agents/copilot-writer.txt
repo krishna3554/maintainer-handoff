@@ -1,0 +1,11 @@
+ ● Add Memory (MCP: … {"detail":"Pass conversation_id from the stored chat (conversation_create /...
+
+Could not store the memory: Meko requires a conversation ID, which was not available. No memory ID was created.
+
+
+
+
+Changes    +0 -0
+AI Credits 0.23 (9s)
+Tokens     ↑ 30.5k (15.1k cached, 15.4k written) • ↓ 385 (242 reasoning)
+Resume     [local session handle removed]

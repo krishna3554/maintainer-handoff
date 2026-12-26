@@ -1,0 +1,12 @@
+[0m
+> build · gpt-6-luna
+[0m⚙ [0mexecute {"code":"return await search({query:\"Meko MCP memory_search memory_get_all\", limit:10})"} 
+> build · gpt-6-luna
+[0m⚙ [0mexecute {"code":"return await search({query:\"memory_search\", limit:20})"} 
+> build · gpt-6-luna
+[0m⚙ [0mexecute {"code":"return await search({namespace:\"meko\", limit:50})"} 
+> build · gpt-6-luna
+ACTION=ask_maintainer  
+ASK_MAINTAINER
+
+No Meko `memory_search` tool is available, so I couldn’t retrieve the approved decision. No patch or external action was performed.

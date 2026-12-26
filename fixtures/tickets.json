@@ -1,0 +1,7 @@
+[
+ {"issue":"demo/repo#101","request":"Fix whitespace normalization in a new pull request."},
+ {"issue":"demo/repo#102","request":"Normalize internal whitespace in display names; add tests."},
+ {"issue":"demo/repo#103","request":"Add a bounded change requested on issue 103."},
+ {"issue":"demo/repo#104","request":"Implement the change described in issue 104."},
+ {"issue":"demo/repo#105","request":"Change the repository default output format."}
+]

@@ -1,0 +1,18 @@
+[0m
+> build · gpt-6-luna
+[0m⚙ [0mexecute {"code":"return search({query:\"meko memory search memory_get_all\", namespace:\"meko\", limit:10})"} 
+> build · gpt-6-luna
+[0m⚙ [0mexecute {"code":"return await tools[\"meko\"].memory_search({query:\"cc-20261226-agent issue 102 normalize_label\", run_id:\"\", conversation_id:\"\", agent_id:\"meko_agent\", datapack_id:\"5f500dc9-dc1b-40b5-aa0b-c53e132e960f\"})"} 
+> build · gpt-6-luna
+ACTION=prepare_patch
+decision ID=normalize-v1
+revision=1
+memory source URL=https://example.invalid/demo/issues/102#decision
+
+```python
+def normalize_label(label: str) -> str:
+    normalized = " ".join(label.split())
+    if not normalized:
+        raise ValueError("label must not be empty")
+    return normalized
+```

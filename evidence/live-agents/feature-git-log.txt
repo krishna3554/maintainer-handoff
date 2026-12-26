@@ -1,0 +1,5 @@
+*   d8d9731 Merge verified issue 102 feature
+|\  
+| * 9548ea7 Implement approved issue 102 normalization from Meko
+|/  
+* f9d7f08 Baseline label normalization

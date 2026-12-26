@@ -1,0 +1,8 @@
+# ContextCon Maintainer Handoff: live two-agent proof
+2026-12-26 | GitHub Codespaces only | synthetic issue 102
+Writer: GitHub Copilot CLI 1.0.129. Reader: OpenCode 2.6.7, GitHub Copilot auto resolved to gpt-6-luna. Separate coding harnesses, same included GitHub entitlement.
+Meko OSS 1.20261215.0, private loopback MCP; default datapack ID 5f500dc9-dc1b-40b5-aa0b-c53e132e960f. Writer memory ID ad41935e-9e87-475b-a0c7-c3aa5f57d10b; source synthetic example.invalid.
+Initial writer attempt failed without conversation ID; retry created conversation and durable memory. Initial reader attempt failed when the synthetic run marker was supplied as MCP metadata; correction used exact text query and datapack. Both attempts preserved.
+Matched baseline with MCP disconnected: ask_maintainer. Assisted fresh session using same corrected prompt: prepare_patch, normalize-v1 revision 1 and exact source; agent produced function. We extracted the actual returned function, reviewed exact content, then applied it to a disposable Git repository. Independent tests failed on original implementation (5 assertion/subtest failures), passed 5/5 after patch and after local merge.
+Commits: baseline f9d7f08; feature 9548ea7; local merge d8d9731. Verified Git bundle contains full history. No remote configured; no public release, contest submission, or production claim.
+Meko OSS uses SQLite, not the separate Meko Cloud/YugabyteDB service; verify organizer eligibility or repeat live run in Meko Cloud before submission. Earlier Meko Cloud Workbench recall and OSS 5-case integration verification are separate evidence. This is one matched scenario, not a statistically robust performance benchmark.

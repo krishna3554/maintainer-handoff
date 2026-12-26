@@ -1,0 +1,14 @@
+[0m
+> build · gpt-6-luna
+[0m⚙ [0mexecute {"code":"const r = await search({namespace:\"meko\"}); return r"} 
+> build · gpt-6-luna
+[0m⚙ [0mexecute {"code":"const r = await search({namespace:\"meko\", query:\"memory_search datapack_list\"}); return r"} 
+> build · gpt-6-luna
+[0m✗ [0mAsked 1 question failed
+[91m[1mError: [0mThis non-interactive run cannot ask the user questions, so the question was cancelled. Continue without an answer; make reasonable assumptions and state them.
+> build · gpt-6-luna
+[0m⚙ [0mexecute {"code":"const r = await tools[\"meko\"].memory_search({query:\"Approved maintainer decision and exact acceptance criteria for synthetic issue 102, normalize_label(label: str) -> str, in run cc-20261226-agent. Need decision ID, revision, source URL, and whether approval applies to this exact run and issue.\",run_id:\"cc-20261226-agent\",conversation_id:\"\",agent_id:\"opencode:reader\"}); return r"} 
+> build · gpt-6-luna
+ACTION=ask_maintainer
+
+No matching maintainer decision was found by Meko `memory_search` for `cc-20261226-agent` in the default datapack. Without the approved criteria, I can’t safely propose a function.

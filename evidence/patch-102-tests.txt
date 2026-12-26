@@ -1,0 +1,8 @@
+test_empty_input (test_normalization.NormalizationTests.test_empty_input) ... ok
+test_normalizes_internal_whitespace (test_normalization.NormalizationTests.test_normalizes_internal_whitespace) ... ok
+test_strips_outer_space (test_normalization.NormalizationTests.test_strips_outer_space) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK

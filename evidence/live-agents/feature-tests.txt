@@ -1,0 +1,10 @@
+test_blank_rejected (test_labels.LabelTests.test_blank_rejected) ... ok
+test_idempotent (test_labels.LabelTests.test_idempotent) ... ok
+test_preserve_case (test_labels.LabelTests.test_preserve_case) ... ok
+test_trim_and_collapse (test_labels.LabelTests.test_trim_and_collapse) ... ok
+test_unicode_whitespace (test_labels.LabelTests.test_unicode_whitespace) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK

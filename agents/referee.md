@@ -1,0 +1,3 @@
+# Evaluator (after decisions have been captured)
+
+Run the five fixtures through the same coding agent with and without Meko in fresh sessions, keeping initial tickets identical and disabling all access to the approved fixture in the reader's workspace. Save the raw client output, source decision ID, action, unnecessary change/clarification counts, prompt counts and duration. Do not expose keys. The supplied CLI reports two deterministic stateless baselines and the policy gate result; those are a controlled regression fixture, **not real model performance**. For the submitted video, use real Codex and Claude Code/OpenCode sessions, record a live Meko write/read, then demonstrate one reviewed local synthetic merge. Record actual measured values only.
